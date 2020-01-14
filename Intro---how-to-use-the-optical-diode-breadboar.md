@@ -13,3 +13,4 @@ These channels will show up as channels 34-37 (needs confirmation) in the BrainV
 [[https://github.com/robecker/trigger_tests_NEULIN/blob/master/Pictures/bipolar.PNG|alt=bipolar]]
 
 
+Once you connected the device to the EEG, and you start recording data with the BrainVision Recorder software you should see the activity in the corresponding channels ramp up or go down depending on the light situation the optical diode detects. You might have to darken the booth, change your visual stimulus etc to get satisfactory results.
