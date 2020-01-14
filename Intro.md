@@ -10,6 +10,6 @@ Once everything is connected, the two external cables (X and Y color) need to go
 
 These channels will show up as channels 34-37 (needs confirmation) in the BrainVision recorder software that you need to use to record the streams. You may have to connect some more 'EEG' channels to have the EEG operating (also needs confirmation).
 
-[[https://github.com/robecker/trigger_tests_NEULIN/origin/master/Pictures/bipolar.png|alt=bipolar]]
+[[https://github.com/robecker/trigger_tests_NEULIN/blob/master/Pictures/bipolar.PNG|alt=bipolar]]
 
 
